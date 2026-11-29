@@ -1,0 +1,8 @@
+{
+  "name": "GoodSeal QC Management Portal",
+  "description": "Enterprise Quality Control Department Management Portal for flexible plastic packaging manufacturing — centralizing technical documentation, digital inspection recorders, NCRs, COAs, laboratory testing, SPC/Cpk analytics, and batch traceability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
